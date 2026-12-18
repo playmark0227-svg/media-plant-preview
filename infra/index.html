@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="ja" id="top"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; base-uri 'none'; object-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff792e">
+
+<link rel="preload" href="/media-plant-preview/assets/network.webp" as="image" imagesrcset="/media-plant-preview/assets/network-small.webp 660w, /media-plant-preview/assets/network.webp 768w" imagesizes="(max-width:680px) 88vw, min(41vw,644px)" fetchpriority="high">
+
+
+<link rel="preload" href="/media-plant-preview/assets/intro.woff2" as="font" type="font/woff2" crossorigin fetchpriority="low">
+
+<link rel="icon" href="/media-plant-preview/assets/smile.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/media-plant-preview/assets/mark.png">
+<title>札幌の社内ネットワーク構築・サーバー管理｜株式会社メディアプラント</title>
+<meta name="description" content="札幌のオフィスのWi-Fiや有線LAN、メールサーバー、ファイル共有を設計・設定。開業や移転に伴う機器の選定から、既存ネットワークの見直し、導入後の保守まで承ります。">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="canonical" href="https://playmark0227-svg.github.io/media-plant-preview/infra/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="札幌の社内ネットワーク構築・サーバー管理｜株式会社メディアプラント">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="株式会社メディアプラント">
+<meta property="og:description" content="札幌のオフィスのWi-Fiや有線LAN、メールサーバー、ファイル共有を設計・設定。開業や移転に伴う機器の選定から、既存ネットワークの見直し、導入後の保守まで承ります。">
+<meta property="og:url" content="https://playmark0227-svg.github.io/media-plant-preview/infra/">
+<meta property="og:image" content="https://playmark0227-svg.github.io/media-plant-preview/assets/share-service-infra.jpg">
+<meta property="og:image:alt" content="Media Plant　札幌のITインフラ構築">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="札幌の社内ネットワーク構築・サーバー管理｜株式会社メディアプラント">
+<meta name="twitter:description" content="札幌のオフィスのWi-Fiや有線LAN、メールサーバー、ファイル共有を設計・設定。開業や移転に伴う機器の選定から、既存ネットワークの見直し、導入後の保守まで承ります。">
+<meta name="twitter:image" content="https://playmark0227-svg.github.io/media-plant-preview/assets/share-service-infra.jpg">
+<meta name="twitter:image:alt" content="Media Plant　札幌のITインフラ構築">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","@id":"https://playmark0227-svg.github.io/media-plant-preview/#organization","name":"株式会社メディアプラント","legalName":"株式会社メディアプラント","alternateName":["メディアプラント","Media Plant"],"url":"https://playmark0227-svg.github.io/media-plant-preview/","logo":{"@type":"ImageObject","url":"https://playmark0227-svg.github.io/media-plant-preview/assets/mark.png","width":512,"height":512},"areaServed":[{"@type":"City","name":"札幌市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"江別市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"石狩市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"恵庭市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"北広島市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"岩見沢市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}}],"address":{"@type":"PostalAddress","postalCode":"003-0833","addressRegion":"北海道","addressLocality":"札幌市白石区","streetAddress":"北郷3条5丁目10-1","addressCountry":"JP"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://playmark0227-svg.github.io/media-plant-preview/contact/","availableLanguage":"ja","hoursAvailable":{"@type":"OpeningHoursSpecification","dayOfWeek":["https://schema.org/Monday","https://schema.org/Tuesday","https://schema.org/Wednesday","https://schema.org/Thursday","https://schema.org/Friday"],"opens":"09:00","closes":"18:00","description":"平日 9:00〜18:00（土日祝を除く）"}}},{"@type":"WebSite","@id":"https://playmark0227-svg.github.io/media-plant-preview/#website","url":"https://playmark0227-svg.github.io/media-plant-preview/","name":"株式会社メディアプラント","alternateName":"メディアプラント","publisher":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/#organization"},"inLanguage":"ja-JP"},{"@type":"WebPage","@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#page","url":"https://playmark0227-svg.github.io/media-plant-preview/infra/","name":"札幌の社内ネットワーク構築・サーバー管理｜株式会社メディアプラント","description":"札幌のオフィスのWi-Fiや有線LAN、メールサーバー、ファイル共有を設計・設定。開業や移転に伴う機器の選定から、既存ネットワークの見直し、導入後の保守まで承ります。","inLanguage":"ja-JP","isPartOf":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/#website"},"publisher":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/#organization"},"primaryImageOfPage":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#image"},"hasPart":[{"@type":"WebPage","@id":"https://playmark0227-svg.github.io/media-plant-preview/network/#page","url":"https://playmark0227-svg.github.io/media-plant-preview/network/","name":"社内LAN・Wi-Fi構築"},{"@type":"WebPage","@id":"https://playmark0227-svg.github.io/media-plant-preview/router/#page","url":"https://playmark0227-svg.github.io/media-plant-preview/router/","name":"ルーターの修理・交換・設置"},{"@type":"WebPage","@id":"https://playmark0227-svg.github.io/media-plant-preview/mailserver/#page","url":"https://playmark0227-svg.github.io/media-plant-preview/mailserver/","name":"メールサーバー構築・管理"}],"mainEntity":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#service"},"breadcrumb":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#breadcrumb"}},{"@type":"ImageObject","@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#image","url":"https://playmark0227-svg.github.io/media-plant-preview/assets/network.webp","contentUrl":"https://playmark0227-svg.github.io/media-plant-preview/assets/network.webp","caption":"オフィスのネットワークスイッチとLANケーブル","width":768,"height":512},{"@type":"Service","@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#service","name":"ITインフラ構築","serviceType":"ITインフラ構築","description":"札幌のオフィスのWi-Fiや有線LAN、メールサーバー、ファイル共有を設計・設定。開業や移転に伴う機器の選定から、既存ネットワークの見直し、導入後の保守まで承ります。","url":"https://playmark0227-svg.github.io/media-plant-preview/infra/","provider":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/#organization"},"areaServed":[{"@type":"City","name":"札幌市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"江別市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"石狩市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"恵庭市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"北広島市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}},{"@type":"City","name":"岩見沢市","containedInPlace":{"@type":"AdministrativeArea","name":"北海道"}}],"mainEntityOfPage":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#page"},"image":{"@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#image"}},{"@type":"BreadcrumbList","@id":"https://playmark0227-svg.github.io/media-plant-preview/infra/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"トップ","item":"https://playmark0227-svg.github.io/media-plant-preview/"},{"@type":"ListItem","position":2,"name":"サービス","item":"https://playmark0227-svg.github.io/media-plant-preview/services/"},{"@type":"ListItem","position":3,"name":"ITインフラ構築","item":"https://playmark0227-svg.github.io/media-plant-preview/infra/"}]}]}</script>
+<style>@font-face{font-family:Outfit;src:url(/media-plant-preview/assets/outfit.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:JP;src:url(/media-plant-preview/assets/text-infra-overview.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:JP;src:url(/media-plant-preview/assets/intro.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+3001,U+3002,U+3042,U+3044,U+304A,U+304B,U+304C,U+304D,U+304F,U+3059,U+305B,U+305D,U+305F,U+3068,U+306A,U+306B,U+306E,U+306F,U+3078,U+307F,U+3082,U+3088,U+3089,U+308B,U+308C,U+308F,U+3093,U+30A2,U+30A3,U+30A8,U+30B3,U+30B5,U+30B7,U+30B9,U+30BD,U+30C6,U+30C7,U+30C8,U+30D1,U+30D3,U+30D7,U+30E0,U+30E1,U+30E9,U+30EA,U+30F3,U+30FB,U+30FC,U+4F1A,U+4FEE,U+52D9,U+5408,U+554F,U+5584,U+5831,U+5BFE,U+5E4C,U+5FDC,U+60A9,U+60C5,U+624B,U+63A2,U+6539,U+672D,U+696D,U+6D41,U+7406,U+793E,U+7B11,U+8A08,U+8CEA,U+9045,U+96C6,U+9854}
+@font-face{font-family:JP;src:url(/media-plant-preview/assets/jp.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+3000,U+3012,U+301C,U+3046,U+3048,U+3051,U+3053,U+3054,U+3055,U+3057,U+3058,U+3060,U+3061,U+3063,U+3064,U+3066,U+3067,U+3069,U+3070,U+3073,U+3079,U+307E,U+3081,U+3084,U+308A,U+308D,U+3092,U+30A1,U+30A4,U+30A9,U+30AB,U+30AF,U+30B0,U+30B6,U+30B8,U+30BF,U+30C3,U+30CD,U+30D0,U+30D5,U+30D6,U+30DA,U+30DB,U+30DE,U+30EB,U+30EC,U+30EF,U+4E00,U+4E01,U+4E0D,U+4ECA,U+4ED5,U+4ED8,U+4F1D,U+4F3A,U+4F55,U+4F5C,U+4F7F,U+4F9D,U+5148,U+5165,U+5168,U+516C,U+5171,U+5177,U+5185,U+51FA,U+5206,U+521D,U+5229,U+5236,U+5237,U+524D,U+529B,U+52D5,U+5317,U+533A,U+5370,U+539F,U+53C2,U+53D7,U+53F0,U+540C,U+540D,U+5668,U+56E0,U+56F0,U+571F,U+5834,U+5909,U+5B50,U+5B57,U+5B89,U+5B9A,U+5BB9,U+5E02,U+5E0C,U+5E33,U+5E73,U+5EA6,U+5F0F,U+5F35,U+5F8C,U+5FC5,U+611F,U+6210,U+6240,U+62C5,U+6301,U+63D0,U+64CD,U+6570,U+6574,U+6587,U+6599,U+65B0,U+65B9,U+65E5,U+6642,U+6708,U+6709,U+671B,U+671F,U+672B,U+672C,U+6761,U+682A,U+6848,U+69CB,U+69D8,U+6A5F,U+6BCE,U+6D77,U+6E1B,U+6E90,U+7269,U+72B6,U+7528,U+753B,U+767D,U+76EE,U+76F4,U+76F8,U+77E5,U+77F3,U+78BA,U+793A,U+795D,U+7968,U+79FB,U+7A2E,U+7A4D,U+7AEF,U+7BC9,U+7D30,U+7D44,U+7DD2,U+7F6E,U+8003,U+805E,U+81EA,U+8868,U+8981,U+898B,U+89A7,U+8A18,U+8A2D,U+8A73,U+8A8D,U+8AB0,U+8ABF,U+8AC7,U+8CA0,U+8D77,U+8EE2,U+8FD1,U+9053,U+9078,U+90CA,U+90F7,U+91D1,U+958B,U+9593,U+9664,U+96FB,U+9762,U+982D,U+983C,U+985E,U+FF08,U+FF09,U+FF1F}
+:root{--ink:#111112;--accent:#ff792e;--paper:#f6f5f0;--rule:#cececa;--side:6.25vw;--unit:min(1vw,16px);--head:clamp(78px,6.8vw,110px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:var(--head);scroll-behavior:smooth;color:var(--ink);font-family:Outfit,JP,'Hiragino Kaku Gothic ProN',Meiryo,sans-serif;-webkit-text-size-adjust:100%}
+body,h1,h2,h3,p,figure,dl,dd,ol{margin:0}
+body{line-height:1.9;font-weight:500;overflow-wrap:anywhere;line-break:strict}
+:focus-visible{outline:3px solid #2456ec;outline-offset:5px}
+::selection{background:#ffcca8;color:#111}
+a,button{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{padding:0;border:none;cursor:pointer;background:none;font:inherit}
+img,svg{display:block}
+img{max-width:100%;height:auto}
+a,button,summary{transition:color .22s,background-color .22s,transform .22s}
+i{font-style:normal;color:var(--accent)}
+button:active,.button:active{transform:scale(.97)}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+.skip:focus{background:white;position:fixed;z-index:50;left:1rem;top:1rem}
+.shell{width:calc(100% - 2 * var(--side));max-width:1400px;margin-inline:auto}
+.top{position:sticky;top:0;z-index:10;background:var(--accent)}
+.navwrap{width:calc(100% - var(--side)*1.35);max-width:1510px;min-height:var(--head);display:flex;align-items:center;gap:clamp(22px,3vw,64px)}
+.logo,.top nav,.button,.burger,.more,.read,.map,.close{display:inline-flex;align-items:center;justify-content:center}
+.top .logo{margin-right:auto}
+.top nav{gap:clamp(24px,2.65vw,56px);white-space:nowrap;font-weight:700;font-size:clamp(.9rem,1.05vw,1.1rem)}
+.top nav a{padding-block:14px}
+footer nav a:hover,.copyright a:hover,.map:hover,.list a:hover{color:#c34300}
+.close:hover svg{transform:rotate(45deg)}
+.burger{display:none}
+.button{font-size:1rem;padding:0 1.6em;min-height:3.65em;gap:.7em;font-weight:750;line-height:1.4;border-radius:99px;white-space:nowrap;letter-spacing:.015em}
+.button svg{width:1.26em;height:auto}
+.primary{background:var(--accent);color:#0b0a09}
+.primary:hover,.choices button:hover{background:var(--ink);color:white}
+.talk{min-height:3.14em;padding-inline:1.4em;font-size:clamp(.9rem,1.05vw,1.125rem);border-radius:99px}
+.read,.more,.map{margin-top:auto;align-self:start;gap:1.1em;font-size:.96rem;font-weight:700}
+.two p,.subrow p,.list{font-size:clamp(1rem,1.23vw,1.36rem)}
+.two p.intro{font-size:clamp(1.6rem,2.4vw,3rem);letter-spacing:-.03em;font-weight:750;line-height:1.52;margin-bottom:.64em}
+.area{align-items:center}
+.area .title{margin-bottom:2.4rem}
+.area p{max-width:33em}
+.hokkaido{justify-self:center;width:84%;max-width:630px}
+.hokkaido svg{width:100%}
+.location{transform-origin:148px 213px}
+.more{margin-top:2em;justify-self:start;gap:1.6em}
+.more svg{width:36px;height:36px;padding:8px}
+.questions+.rel{margin-top:2rem}
+.questions details{border-bottom:1px solid #bcbcb9}
+.questions details:first-child{border-top:1px solid #bcbcb9}
+summary::-webkit-details-marker{display:none}
+summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto;align-items:center;column-gap:1.2em;font-weight:700;cursor:pointer;padding:1.5em 0;font-size:clamp(1rem,1.26vw,1.3rem);line-height:1.65}
+summary span{font-size:1.6em;line-height:1;font-weight:560}
+summary svg{transition:transform .25s}
+summary:hover svg{color:#e35611}
+details[open]>summary svg{transform:rotate(45deg)}
+.questions details p{margin:0 2.4em 1.7em;font-size:clamp(1rem,1.17vw,1.25rem);color:#393937}
+.contact{background:var(--accent);padding-block:calc(6.5 * var(--unit))}
+.contact .two{align-items:center}
+.contact p{margin-top:1.65em;font-weight:600}
+.contact-actions>div{display:flex;gap:14px;flex-wrap:wrap}
+.contact-actions .button{background:var(--ink);color:white;font-size:clamp(1rem,1.24vw,1.3rem)}
+.contact-actions .button+ .button{background:white;color:var(--ink)}
+.contact-actions .button:hover{background:#ffe7db;color:var(--ink)}
+.rel a:hover,.back:hover{text-decoration:underline;text-underline-offset:5px}
+.contact-actions>span{display:block;margin-top:1.2em;font-size:.94rem;font-weight:600}
+.foot-row{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:32px;padding-block:74px}
+.foot-row nav{display:grid;justify-items:start;gap:10px;font-weight:650}
+.foot-row p{font-size:.9375rem;margin-top:1.2em}
+.copyright{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--rule);padding:22px 0;font-size:.875rem}
+.copyright small{font-size:.875rem}
+
+.crumb{display:flex;flex-wrap:wrap;gap:.24em .9em;line-height:1.75;padding-top:1.8em;font-size:.875rem;color:#535353}
+.crumb a{text-decoration:underline;text-underline-offset:4px}
+.lead,.intro-page{padding-block:clamp(56px,6vw,116px)}
+.lead{align-items:center;grid-template-columns:46% 47%}
+.subhead{font-weight:830;font-size:clamp(2.4rem,4.3vw,5.1rem);letter-spacing:-.024em;line-height:1.36}
+.lead p{margin:1.4em 0 2em}
+.lead.area .intro{margin-top:1em}
+.subrow{border-top:1px solid var(--rule);padding-block:clamp(48px,5.75vw,108px);display:grid;grid-template-columns:35% 60%;justify-content:space-between}
+.subrow>h2{font-size:clamp(1.5rem,2.2vw,2.6rem);letter-spacing:-.035em;line-height:1.45}
+.subrow>h2:before{content:"";display:inline-block;vertical-align:.15em;width:.42em;aspect-ratio:1;background:var(--accent);border-radius:50%;margin-right:.55em}
+.item+.item{margin-top:2.6em}
+.subrow p.note{font-size:.96rem;margin-top:2em;color:#444}
+.list>div{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;border-bottom:1px solid #dfdfdc;padding-block:1.2em}
+.list>div:first-child{padding-top:0}
+dt{font-weight:700}
+dd{width:66%}
+dd:has(b){text-align:right;flex:none;width:auto}
+dd b{font-weight:600}
+.map{gap:.45em;margin-top:.5em}
+.map svg{width:18px}
+.rel{display:flex;flex-wrap:wrap;gap:12px}
+p+.rel{margin-top:1.6em}
+.rel a{padding:.6em 1.2em;border-radius:8px;background:var(--paper);font-weight:650}
+html:has(dialog[open]){overflow:hidden}
+dialog{color:var(--ink);padding:clamp(32px,4vw,70px);border:none;width:min(640px,94vw);max-width:none;border-radius:16px;max-height:88dvh}
+dialog::backdrop{background:rgba(16,15,13,.52);backdrop-filter:blur(4px)}
+.close{position:absolute;right:14px;top:14px;border-radius:50%;width:40px;height:40px;background:var(--paper)}
+.close svg{transition:transform .2s}
+dialog h2{font-size:clamp(1.4rem,2.1vw,2rem);margin-bottom:.9em;line-height:1.55;outline:none}
+.choices{display:grid;gap:10px}
+.choices button{padding:1.12em 1.25em;text-align:left;border-radius:9px;background:var(--paper);display:flex;align-items:center;justify-content:space-between;line-height:1.6;gap:12px;font-weight:650}
+.choices svg{flex:none;color:#e45918}
+.result h3{font-size:1.55rem;margin:.6em 0;outline:none}
+.result>div{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0 22px}
+.result a:last-child{background:var(--paper)}
+.back{font-size:.95rem;text-decoration:underline;text-underline-offset:5px}
+
+/* PC support desk */
+.logo{flex:none;gap:.33em;font-size:clamp(1.85rem,2.38vw,2.8rem);line-height:1.05;letter-spacing:-.038em;font-weight:760}
+.logo svg{width:1.25em;flex:none}
+.logo span{margin-bottom:.06em}
+.top nav a[aria-current],.top nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.top{transition:box-shadow .2s}
+.top.scrolled{box-shadow:0 2px #111}
+.talk{background:var(--ink);color:white;padding-inline:1.6em}
+.talk:hover{background:white;color:var(--ink)}
+.hero{background:var(--accent);overflow:hidden}
+.stage{display:grid;grid-template-columns:52% 48%;position:relative;align-items:center;padding-block:calc(5.2 * var(--unit)) calc(7.15 * var(--unit))}
+.message{z-index:1;position:relative}
+.kicker{display:flex;align-items:center;gap:.48em;font-size:clamp(.94rem,1.25vw,1.38rem);font-weight:750;letter-spacing:.045em}
+.kicker svg{width:1.24em;height:auto;stroke-width:2.2}
+.message h1{font:inherit}
+.message h1 strong{display:block;margin:.26em 0 .44em -.035em;font-size:calc(5.65 * var(--unit));line-height:1.26;font-weight:900;letter-spacing:-.028em;white-space:nowrap}
+.message h1 strong span{position:relative}
+.message h1 strong svg{position:absolute;width:105%;height:.24em;top:94%;left:0;overflow:visible}
+.message p{font-size:clamp(1rem,1.27vw,1.33rem);font-weight:600;line-height:1.9;letter-spacing:.014em;text-wrap:pretty}
+.find{background:white;border:2px solid var(--ink);box-shadow:4px 5px var(--ink);margin-top:1.85em;padding:0 2em;font-size:clamp(1rem,1.29vw,1.42rem);min-height:3.48em;gap:.85em;transition:box-shadow .2s,transform .2s,background .2s}
+.find:hover{background:white;color:inherit;transform:translate(3px,4px);box-shadow:1px 1px var(--ink)}
+.find svg{stroke-width:2.35}
+.scene{width:100%;aspect-ratio:1.32;position:relative;isolation:isolate;pointer-events:none}
+.window,.viewer{border:clamp(2px,.2vw,4px) solid var(--ink);border-radius:clamp(12px,1.3vw,24px);background:#fffcf5;overflow:hidden;box-shadow:calc(.58 * var(--unit)) calc(.62 * var(--unit)) var(--ink)}
+.window{position:absolute;inset:0 3% 6% 6%;transform:rotate(5deg);background-image:radial-gradient(#b0aaa4 1px,transparent 1.4px);background-size:calc(1.06 * var(--unit)) calc(1.06 * var(--unit))}
+.window-bar{background:white;border-bottom:clamp(2px,.18vw,4px) solid;display:flex;gap:1.2%;align-items:center;padding:0 3%;aspect-ratio:14}
+.window-bar b{width:2.35%;aspect-ratio:1;border-radius:50%;background:currentColor}
+.window-bar b:first-child{background:var(--accent);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.window-bar span{margin-left:auto;width:6%;height:36%;background:repeating-linear-gradient(#111 0px 2px,transparent 2px 5px)}
+.scene img{position:absolute;top:14.5%;width:104%;max-width:none;left:-2%;filter:drop-shadow(0 1.25vw .7vw #431d0026)}
+.sparks svg,.cursor{position:absolute;shape-rendering:crispEdges}
+.sparks svg:first-child{width:11%;left:-6%;top:18%;color:white}
+.sparks svg:nth-child(2){width:5%;left:0%;top:9%}
+.sparks svg:nth-child(3){width:8%;right:-8%;top:41%;color:white}
+.cursor{right:-1%;bottom:-8%;width:11%;filter:drop-shadow(.25vw .3vw 0 #111)}
+.shortcuts{border-block:2px solid var(--ink);background:#fffcf5}
+.shortcuts .shell{display:flex;max-width:1470px;width:93%;padding-block:calc(2.65 * var(--unit))}
+.shortcut{display:flex;flex:1;justify-content:center;gap:1em;align-items:center;font-size:clamp(1rem,1.36vw,1.5rem);font-weight:760;line-height:1.5}
+.shortcut+.shortcut{border-left:1px solid #afaead}
+.shortcut img{width:calc(4.4 * var(--unit));height:auto;image-rendering:pixelated;transition:transform .3s cubic-bezier(.2,.9,.4,1.5)}
+.shortcut small{display:block;font-size:clamp(.875rem,1vw,1.085rem);color:#54534e;font-weight:500;letter-spacing:.015em;margin-top:.2em}
+.shortcut:hover img{transform:rotate(-8deg) translateY(-5px)}
+.shortcut:hover span{color:#b43b04}
+.pad{padding-block:clamp(70px,7.6vw,134px)}
+.soft{background:var(--paper)}
+.title{display:block;font-size:clamp(2.25rem,3.55vw,4rem);letter-spacing:-.044em;line-height:1.34;font-weight:820}
+.title small,.subhead small{font:700 clamp(.875rem,1.06vw,1.1rem)/1.4 Outfit,sans-serif;letter-spacing:.1em;text-transform:uppercase;display:flex;align-items:center;gap:.7em;margin-bottom:1.05em}
+.title small:before,.subhead small:before{content:"";display:inline-block;aspect-ratio:1;width:1.2em;background:var(--accent);clip-path:polygon(40% 0,60% 0,60% 20%,80% 20%,80% 40%,100% 40%,100% 60%,80% 60%,80% 80%,60% 80%,60% 100%,40% 100%,40% 80%,20% 80%,20% 60%,0 60%,0 40%,20% 40%,20% 20%,40% 20%)}
+.two{display:grid;grid-template-columns:43% 48%;justify-content:space-between;align-items:start}
+.viewer img{aspect-ratio:1.62;width:100%;object-fit:cover}
+.viewer .window-bar{background:var(--accent)}
+.viewer .window-bar b:first-child{background:white}
+.more{border-bottom:1.5px solid;padding-bottom:.3em;gap:1em}
+.more svg{width:1.6em;height:auto;padding:3px;border-radius:50%;background:var(--accent)}
+.more:hover{color:#ac3503}
+h3,.list b{font-size:clamp(1.22rem,1.68vw,2rem);font-weight:750;line-height:1.45;letter-spacing:-.018em}
+.area{align-items:center}
+.contact{background:var(--ink);color:white}
+.contact-actions .button{background:var(--accent);color:var(--ink)}
+.contact-actions .button:hover{background:#fbdcb7}
+.contact .two{grid-template-columns:40% 55%}
+.contact-actions{justify-self:end}
+.contact .title{font-size:clamp(2.3rem,4.3vw,5rem)}
+.detail .subhead{font-size:clamp(2.1rem,3.9vw,4.4rem)}
+.lead{grid-template-columns:46% 46%;align-items:center}
+.lead .button{background:var(--ink);color:white}
+.lead .button:hover{background:var(--accent);color:var(--ink)}
+.subrow>h2:before{border-radius:0}
+dialog{border:2px solid;box-shadow:6px 7px #111;padding:85px clamp(25px,3.5vw,50px) 40px}
+.box-bar{position:absolute;left:0;top:0;right:0;height:51px;background:var(--accent);border-bottom:2px solid;display:flex;align-items:center;justify-content:center;font-weight:750;font-size:1.22rem;letter-spacing:-.04em}
+.close{background:transparent;z-index:1;top:4px;right:7px}
+
+@media(max-width:1140px){
+ .navwrap{gap:20px}
+ .top nav{gap:20px;font-size:.875rem}
+ .talk{font-size:.875rem}
+ .contact .button{padding-inline:1.1em}
+ .stage{padding-block:5.6vw 7.6vw}
+ .shortcut{font-size:1rem;gap:.77em}
+ .shortcut img{width:48px}
+ .message p{letter-spacing:0}
+ .window-bar span{height:9px}
+}
+@media(max-width:960px){
+ :root{--head:68px;--side:4.3vw}
+ .navwrap{width:calc(100% - var(--side)*1.6);gap:13px}
+ .top nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;padding:15px var(--side) 34px;flex-direction:column;align-items:stretch;justify-content:start;gap:0;box-shadow:0 18px 20px #18151112;max-height:calc(100dvh - var(--head));overflow:auto;font-size:1rem}
+ .top nav.expanded{display:flex}
+ .top nav>a{border-top:1px solid var(--rule)}
+ .burger{display:flex;flex-direction:column;gap:6px;background:none;height:42px;width:42px;border-radius:50%;border:2px solid;flex:none}
+ .burger span{width:20px;height:2px;background:var(--ink);transition:transform .28s}
+ .burger[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}
+ .burger[aria-expanded=true] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+ .find{min-height:3.25em}
+ .stage{padding-block:6vw 9vw}
+ .kicker{font-size:.88rem;letter-spacing:0}
+ .message h1 strong{font-size:5.92vw}
+ .message p{max-width:44vw;font-size:1rem}
+ .message p{letter-spacing:0}
+ .message p{text-wrap:balance}
+ .shortcuts .shell{display:grid;grid-template-columns:1fr 1fr;width:100%;padding:0}
+ .shortcut{justify-content:start;padding:20px 0 20px 18%;gap:1.15em}
+ .shortcut:nth-child(odd){border-left:none}
+ .shortcut:nth-child(n+3){border-top:1px solid #aaa}
+ aside .shortcut:last-child{grid-column:1/-1;padding-left:9%}
+ .contact .two{grid-template-columns:100%;gap:1.8rem;align-items:stretch}
+ .contact-actions{justify-self:start}
+ .contact .button{padding-inline:1.4em}
+ .two p.intro{font-size:1.35rem}
+ .subrow{grid-template-columns:31% 64%}
+ .lead .button{min-height:3.2em}
+ .foot-row{grid-template-columns:1.35fr 1fr .9fr;gap:18px}
+ .foot-row nav{font-size:.9rem}
+ .pad{padding-block:66px}
+ .title{font-size:2rem}
+ .detail .subhead{font-size:4.4vw}
+}
+@media(max-width:680px){
+ :root{--side:5.6vw;--head:68px}
+ .navwrap{gap:9px;width:92%}
+ .top .logo{font-size:clamp(1.36rem,6.1vw,1.85rem);gap:.28em}
+ .talk{font-size:.8125rem;padding-inline:1.15em;min-height:40px;gap:.5em}
+ .talk svg{display:none}
+ .burger{width:40px;height:40px}
+ .burger span{width:16px}
+ .stage{display:flex;flex-direction:column;gap:0;padding-block:24px 42px}
+ .message{display:contents}
+ .kicker{align-self:center;justify-content:center;line-height:1.5;font-size:clamp(.875rem,3.86vw,1.12rem);letter-spacing:.03em}
+ .message h1 strong{font-size:min(11.8vw,64px);line-height:1.23;margin:.24em -.39em 0 0;text-align:center}
+ .scene{width:min(82vw,409px);margin:min(10vw,48px) 0 min(9vw,42px)}
+ .window{box-shadow:5px 6px var(--ink);background-size:8px 8px;border-radius:11px}
+ .window-bar{aspect-ratio:12}
+ .window-bar b{width:2.7%}
+ .window-bar span{height:8px;background:repeating-linear-gradient(#111 0px 1.5px,transparent 1.5px 3px)}
+ .sparks svg:nth-child(3){right:-8.5%;top:29%}
+ .cursor{right:-3%;bottom:-8%}
+ .message p{order:1;font-weight:600;line-height:1.77;max-width:100%;text-align:center;font-size:clamp(1rem,3.2vw,1.15rem)}
+ .message .find{order:2;min-height:3.35em;font-size:1rem;padding-inline:1.8em;margin:1.25em 0 0;box-shadow:3px 4px var(--ink)}
+ .shortcut{font-size:clamp(.875rem,3.6vw,1.1rem);padding:20px 0;gap:.57em;justify-content:center;flex-direction:column;text-align:center;line-height:1.28}
+ .shortcut img{width:42px}
+ .shortcut small{font-size:.78rem}
+ aside .shortcut:last-child{padding-left:0}
+ .pad,.contact{padding-block:54px}
+ .viewer{box-shadow:4px 5px var(--ink)}
+ .title,.contact .title{font-size:clamp(1.86rem,8.3vw,2.65rem)}
+ .title small,.subhead small{margin-bottom:.7em}
+ .two,.subrow{display:flex;flex-direction:column;gap:26px;align-items:stretch}
+ .area .title{margin-bottom:26px}
+ .area p br{display:none}
+ .hokkaido{align-self:center;width:79%;max-width:360px}
+ .more{margin-top:24px}
+ .questions details p{margin-left:1.8em;margin-right:.8em}
+ summary{gap:.8em;padding:1.25em 0}
+ .contact p{margin-top:1.1em}
+ .contact p br{display:none}
+ .contact-actions>div,.result>div{display:grid;gap:10px}
+ .foot-row{grid-template-columns:1fr auto;gap:30px 10px;padding-block:46px}
+ .foot-row>div{grid-column:1/-1}
+ .foot-row p{font-size:.875rem}
+ .copyright,.copyright small{font-size:.81rem}
+ .lead,.intro-page{padding-block:38px}
+ .lead img{aspect-ratio:1.8;object-fit:cover}
+ .lead p{margin:1.1em 0 1.3em}
+ .subrow{padding-block:40px;gap:1.7em}
+ .subrow>h2{font-size:1.5rem}
+ .item h3{font-size:1.23rem}
+ .item+.item{margin-top:1.85em}
+ .list>div:not(:has(b)){display:block}
+ .list dd:not(:has(b)){width:auto;margin-top:.4rem}
+ .list b{font-size:1.15rem}
+ .choices button{font-size:.94rem;padding:.9em .8em;gap:5px}
+ .choices svg{width:18px}
+}
+@media(max-width:460px){.address{display:block}}
+@media(max-width:680px){
+ .detail .subhead{font-size:clamp(1.83rem,8.7vw,3rem)}
+ dialog{padding:72px 18px 28px}
+}
+@media(max-width:370px){
+ .navwrap{width:94%;gap:6px}
+ .top .logo{font-size:6.2vw}
+ .talk{padding-inline:.9em;font-size:.75rem}
+ .message p{font-size:1rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .window{animation:open .6s ease-out backwards}
+ .scene img{animation:arrive .45s cubic-bezier(.22,.76,.31,1.12) backwards}
+ .cursor{animation:point 1.05s .2s cubic-bezier(.23,.72,.32,1) backwards}
+ .sparks svg{animation:shine 3.4s ease-in-out infinite}
+ .sparks svg:nth-child(2){animation-delay:.35s}
+ .sparks svg:nth-child(3){animation-delay:.55s}
+ .message h1 strong path{stroke-dasharray:210;animation:underline .6s .45s ease-out backwards}
+ .reveal,dialog[open],.expanded{animation:appear .42s cubic-bezier(.2,.65,.27,1) backwards;animation-delay:var(--delay,0s)}
+ @keyframes open{from{transform:rotate(-2deg) scale(.9);opacity:.7}}
+ @keyframes arrive{from{transform:translateY(4%) scale(.94)}}
+ @keyframes underline{from{stroke-dashoffset:210}}
+ @keyframes shine{0%,60%,100%{transform:scale(1)}75%{transform:scale(.36)}88%{transform:scale(1.05)}}
+ @keyframes point{0%{opacity:0;transform:translate(50%,68%)}60%{opacity:1;transform:none}74%{transform:scale(.82)}100%{transform:none}}
+ @keyframes appear{from{opacity:.15;transform:translateY(12px)}}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::after,*::before{transition:none!important}
+}
+
+.affiliation{display:flex;align-items:center;gap:1.55rem;border-block:1px solid var(--rule);padding:1.15rem 0;margin-top:1.8rem}
+.affiliation>span{font-size:.96rem;font-weight:700}
+.partner{display:inline-flex;align-items:center;gap:1rem;line-height:1.4}
+.partner strong{font-size:1.6rem;font-weight:680;letter-spacing:-.04em}
+.partner>span{font-size:.875rem;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.partner:hover{color:#a63800}
+@media(max-width:370px){
+ .kicker{font-size:.8125rem;letter-spacing:0}
+ .kicker svg{flex:none}
+}
+
+.home-index .shortcut{gap:clamp(10px,1.2vw,22px)}
+.home-index .shortcut img{width:clamp(42px,4.15vw,68px)}
+.foot-row .affiliation{max-width:330px;padding-block:.85rem;margin-top:1.1rem;border-bottom:0;gap:1.1rem}
+.foot-row .affiliation>span{font-size:.875rem}
+.foot-row .partner strong{font-size:1.3rem}
+.foot-row nav{align-content:start}
+.foot-row nav:first-of-type>a:first-child{font-weight:800}
+@media(min-width:681px) and (max-width:960px){
+ .home-index .shell{display:flex;width:96%;padding-block:23px}
+ .home-index .shortcut{flex-direction:column;justify-content:center;text-align:center;font-size:.95rem;gap:.6em;line-height:1.3;padding:0;border-top:none}
+ .home-index .shortcut+.shortcut{border-left:1px solid #aaa}
+ .home-index .shortcut small{font-size:.78rem}
+}
+@media(max-width:680px){
+ .home-index .shortcut{gap:10px;padding:17px 0}
+ .home-index .shortcut:first-child{grid-column:1/-1;flex-direction:row;gap:1.1rem;text-align:left;padding-block:18px;font-size:1.05rem}
+ .home-index .shortcut:first-child img{width:50px}
+ .home-index .shortcut:nth-child(even){border-top:1px solid #aaa;border-left:0}
+ .home-index .shortcut:nth-child(odd):not(:first-child){border-left:1px solid #aaa}
+ .foot-row .affiliation{margin-top:.75rem;padding-bottom:0;max-width:100%}
+ .foot-row nav{font-size:clamp(.83rem,3.8vw,.97rem)}
+}
+.area-options{margin-top:2em}
+.answer-next{margin:0 1em 1.8em 2.4em}
+.questions details p:has(+.answer-next){margin-bottom:1em}
+.answer-next .more{margin-top:0;text-align:left}
+.answer-next svg,.more svg{flex:none}
+@media(max-width:680px){.answer-next{margin-left:1.8em}}
+</style>
+<noscript><style>.desk-steps,#consult,.find,.burger{display:none!important}.top{position:relative!important}.navwrap{flex-wrap:wrap}.top nav#navigation{position:static;display:flex;flex-direction:row;flex-wrap:wrap;order:3;width:100%;padding:12px 0;box-shadow:none;gap:12px;max-height:none}.top nav#navigation a{padding:4px;border:0;font-size:14px}</style></noscript>
+<script src="/media-plant-preview/app.js" defer></script></head>
+<body class="detail"><a class="skip" href="#main">本文へ移動</a>
+<header class="top">
+ <div class="navwrap shell"><a class="logo" href="/media-plant-preview/" aria-label="Media Plant トップページ"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 36" aria-hidden="true"><path fill="currentColor" d="M5 0h30v3h3v24h-3v3H5v-3H2V3h3zM0 32h40v4H0z"/><path fill="var(--screen,#ff792e)" d="M11 6h4v7h-4zm14 0h4v7h-4zM8 16h4v3h4v2h8v-2h4v-3h4v4h-3v3h-4v2H15v-2h-4v-3H8z"/></svg><span lang="en">Media Plant</span></a>
+ <nav id="navigation" aria-label="メインメニュー">
+  <a href="/media-plant-preview/services/" aria-current="location">サービス</a>
+  <a href="/media-plant-preview/flow/">修理の流れ</a>
+  <a href="/media-plant-preview/area/">対応エリア</a>
+  <a href="/media-plant-preview/qa/">よくある質問</a>
+  <a href="/media-plant-preview/company/">会社情報</a>
+ </nav>
+ <a class="button primary talk" href="/media-plant-preview/contact/?topic=infra"><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>お問い合わせ</a>
+ <button type="button" class="burger" aria-controls="navigation" aria-expanded="false" aria-label="メニューを開く"><span></span><span></span></button>
+ </div>
+</header><main id="main">
+<nav class="crumb shell" aria-label="パンくず"><a href="/media-plant-preview/">トップ</a><span aria-hidden="true">/</span><a href="/media-plant-preview/services/">サービス</a><span aria-hidden="true">/</span><span aria-current="page">ITインフラ構築</span></nav>
+
+  <div class="shell">
+   <div class="lead two"><div><h1 class="subhead"><small lang="en">IT Infrastructure</small>ITインフラ構築</h1><p>会議室だけWi-Fiが弱い。共有フォルダを社外からも使いたい。日々の仕事で不便な場面を伺い、オフィスに合った機器や回線の使い方をご提案します。</p><a class="button primary" href="/media-plant-preview/contact/?topic=infra"><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>このサービスを相談する</a></div>
+   <div class="viewer"><div class="window-bar" aria-hidden="true"><b></b><b></b><b></b><span></span></div><img src="/media-plant-preview/assets/network.webp" srcset="/media-plant-preview/assets/network-small.webp 660w, /media-plant-preview/assets/network.webp 768w" sizes="(max-width:680px) 88vw, min(41vw,644px)" alt="オフィスのネットワークスイッチとLANケーブル" width="768" height="512" fetchpriority="high"></div></div>
+   <section class="subrow"><h2>目的別のサービス</h2><div><div class="rel"><a href="/media-plant-preview/network/">社内LAN・Wi-Fi構築</a><a href="/media-plant-preview/router/">ルーターの修理・交換・設置</a><a href="/media-plant-preview/mailserver/">メールサーバー構築・管理</a></div></div></section>
+   <section class="subrow"><h2>社内のIT環境を整える</h2><div><section class="item"><h3>有線LAN・無線LANの設定</h3><p>同時に接続する台数やWi-Fiの電波が弱い場所を確認し、配線や無線アクセスポイントの配置を考えます。事務所の開設や移転に伴う機器の選定、インターネット接続の設定も承ります。</p></section><section class="item"><h3>ファイル共有・ストレージ</h3><p>担当者のパソコンにしかない資料を、必要なメンバーが探しやすい場所へ。部署や業務ごとにアクセスできる範囲を整理し、ファイルサーバーやストレージを構築します。</p></section><section class="item"><h3>独自ドメイン・メールサーバー</h3><p>社名や店名を使った独自ドメインとメールアドレスの取得を代行します。メールサーバーの構築から、個人用・部署用のアドレスの管理、各パソコンでの送受信設定までご相談いただけます。</p></section><section class="item"><h3>サーバー管理代行と機器の保守</h3><p>社員の入れ替わりで共有フォルダを使う人が変わったときなど、サーバーの設定変更や日々の管理を代行します。パソコンやネットワーク機器の手配、導入後の保守・メンテナンスも承ります。</p></section></div></section>
+
+
+   <section class="subrow"><h2>ご相談の前に</h2><div><p>従業員数、接続したい端末の台数、事業所の間取りを分かる範囲でお知らせください。開業・移転の場合は、業務を始める日を目安に作業の順序とお見積もりをご案内します。</p> <a class="more" href="/media-plant-preview/area/">出張エリアを見る<svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></a></div></section>
+   <section class="subrow"><h2>よくある質問</h2><div><div class="questions"><details><summary><span aria-hidden="true">Q</span>会議中だけWi-Fiが途切れる場合、何を確認しますか？<svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>接続が集中する時間帯と人数、会議室以外でも同じ症状が出るかを伺います。端末の台数と間取りが分かると、機器の位置や有線接続の使い分けを検討できます。</p><div class="answer-next"><a class="more" href="/media-plant-preview/network/">社内LAN・Wi-Fi構築<svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></a></div></details><details><summary><span aria-hidden="true">Q</span>移転前にメールについて整理しておくことはありますか？<svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></summary><p>利用者のアドレス、複数人で使う代表窓口、過去のメールを保管している場所を整理してください。移転と同時に契約先が変わる場合は、切り替え時期も確認します。</p><div class="answer-next"><a class="more" href="/media-plant-preview/mailserver/">メールサーバー構築・管理<svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></a></div></details></div><a class="more" href="/media-plant-preview/qa/">ご依頼前のよくある質問を見る<svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M12 4v16"/></svg></a></div></section>
+  </div>
+  <aside aria-label="その他のサービス"><div class="shortcuts"><div class="shell"><a class="shortcut" href="/media-plant-preview/pc_repair/"><img src="/media-plant-preview/assets/repair.svg" width="64" height="64" alt=""><span>パソコン修理・設定<small lang="en">PC Repair</small></span></a><a class="shortcut" href="/media-plant-preview/system/"><img src="/media-plant-preview/assets/system.svg" width="64" height="64" alt=""><span>業務改善システム<small lang="en">Business Systems</small></span></a><a class="shortcut" href="/media-plant-preview/hpdesign/"><img src="/media-plant-preview/assets/design.svg" width="64" height="64" alt=""><span>Web制作・デザイン<small lang="en">Web & Design</small></span></a></div></div></aside>
+<section id="contact" class="contact">
+ <div class="shell two">
+  <div><h2 class="title"><small lang="en">Contact</small>お問い合わせ</h2>
+  <p>機器の台数や、接続にお困りの場所を分かる範囲でお知らせください。</p></div>
+  <div class="contact-actions"><div><a class="button" href="/media-plant-preview/contact/?kind=inquiry&amp;topic=infra"><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>お問い合わせフォーム</a><a class="button" href="/media-plant-preview/contact/?kind=request&amp;topic=infra"><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 2h10l4 4v16H5zM14 2v5h5M9 12h6m-6 4h4"/></svg>ご依頼フォーム</a></div>
+  <span>受付時間　平日 9:00〜18:00（土日祝を除く）</span></div>
+ </div>
+</section>
+</main><footer><div class="shell">
+ <div class="foot-row"><div><a class="logo" href="/media-plant-preview/" aria-label="Media Plant トップページ"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 36" aria-hidden="true"><path fill="currentColor" d="M5 0h30v3h3v24h-3v3H5v-3H2V3h3zM0 32h40v4H0z"/><path fill="var(--screen,#ff792e)" d="M11 6h4v7h-4zm14 0h4v7h-4zM8 16h4v3h4v2h8v-2h4v-3h4v4h-3v3h-4v2H15v-2h-4v-3H8z"/></svg><span lang="en">Media Plant</span></a><p>株式会社メディアプラント<br>〒003-0833<span class="address"> 北海道札幌市白石区北郷3条5丁目10-1</span></p></div>
+ <nav aria-label="フッター サービス"><a href="/media-plant-preview/services/">サービス一覧</a><a href="/media-plant-preview/pc_repair/">パソコン修理・設定</a><a href="/media-plant-preview/system/">業務改善システム</a><a href="/media-plant-preview/infra/">ITインフラ構築</a><a href="/media-plant-preview/hpdesign/">Web制作・デザイン</a></nav>
+ <nav aria-label="フッター 会社案内"><a href="/media-plant-preview/flow/">修理の流れ</a><a href="/media-plant-preview/area/">対応エリア</a><a href="/media-plant-preview/qa/">よくある質問</a><a href="/media-plant-preview/company/">会社情報</a><a href="/media-plant-preview/contact/">お問い合わせ・ご依頼</a><a href="/media-plant-preview/sitemap.html">サイトマップ</a></nav>
+ </div>
+ <div class="copyright"><small lang="en">© MEDIA PLANT Co., Ltd.</small><a href="#top">ページの先頭へ</a></div>
+</div></footer>
+</body></html>
